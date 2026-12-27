@@ -1,4 +1,4 @@
-# Tetris VGA on FPGA
+# Đề tài V1: Thiết kế game Tetris VGA trên FPGA
 
 ## 1. Giới thiệu
 Dự án xây dựng trò chơi Tetris chạy trên FPGA
