@@ -29,3 +29,5 @@ Digilent Arty A7-35T bằng VHDL.
 - BTN2: Hard Drop.
 - BTN3: Xoay khối.
 - SW0: Reset.
+
+Video kết quả thực nghiệm: https://drive.google.com/drive/folders/1BYXSPgIfoSPj3unkuTX_uhbWzUExR8Y2?usp=sharing
