@@ -21,6 +21,7 @@ Digilent Arty A7-35T bằng VHDL.
 
 ## 4. Cấu trúc mã nguồn
 - src/: Các module VHDL và testbench:
+
 clk_gen.vhd
 
 vga_ctrl.vhd
