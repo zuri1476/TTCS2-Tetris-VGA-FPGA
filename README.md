@@ -20,8 +20,27 @@ Digilent Arty A7-35T bằng VHDL.
 - Đồng bộ và chống dội nút nhấn.
 
 ## 4. Cấu trúc mã nguồn
-- src/: Các module VHDL và testbench.
-- constraints/: Tệp ràng buộc XDC.
+- src/: Các module VHDL và testbench:
+clk_gen.vhd
+
+vga_ctrl.vhd
+
+game_board.vhd
+
+top.vhd
+
+tb_clk_gen.vhd
+
+tb_vga_ctrl.vhd
+
+tb_game_board.vhd
+
+tb_game_board_auto.vhd
+
+tb_top.vhd
+
+- constraints/: Tệp ràng buộc XDC:
+arty_a7.xdc
 
 ## 5. Điều khiển
 - BTN0: Di chuyển phải.
